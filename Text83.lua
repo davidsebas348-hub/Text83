@@ -18,7 +18,7 @@ local numericBoxes = {
     ["JUMPPOWER"] = true,
     ["GRAVITY"] = true,
     ["RANGE"] = true,
-    ["SIZE"] = true,
+    ["TAMAÑO"] = true,
     ["FLY SPEED"] = true,
     ["TRASPARENCY 0-1"] = true,
     ["FOV SIZE"] = true,
@@ -186,7 +186,7 @@ local buttonTitles = {
     [""] = "ENEMIES",
     [""] = "PLAYERS",
 
-    ["HITBOX EXTENDER"] = "HITBOX",
+    ["EXPANDIR HITBOX"] = "HITBOX",
     ["AUTO KILL ENEMIES"] = "KILL",
     ["MULTIPLY DAMAGE"] = "DAMAGE MULTIPLIER",
     ["INFINITY AMMO"] = "MODIFY GUNS",
@@ -266,8 +266,12 @@ local textboxButtons = {
     variable = "FLY_SPEED",
     url = nil
     },
-    ["SIZE"] = {
+    ["TAMAÑO"] = {
     variable = "HITBOX_SIZE",
+    url = nil
+    },
+    ["TRANSPARENCIA 0-1"] = {
+    variable = "HITBOX_TRANSPARENCY",
     url = nil
     },
     ["NOMBRE DE EL JUGADOR"] = {
@@ -779,6 +783,9 @@ local menuData = {
     "INVISIBLE POR 7 SEGUNDOS",
     "RESISTENCIA INFINITA",
     "QUITAR LAS PAREDES INVISIBLES",
+    "EXPANDIR HITBOX",
+    "TAMAÑO",
+    "TRANSPARENCIA 0-1",
     "SPEED",
     "JUMPPOWER",  
     "GRAVITY",
@@ -973,8 +980,8 @@ if topTitle then
         elseif opt == "" then
             loadstring("getgenv().OnlyVisible = not getgenv().OnlyVisible")()
                             
-        elseif opt == "AUTO DAR SHAWARMA" then
-            loadstring(game:HttpGet("https://raw.githubusercontent.com/davidsebas348-hub/Text273/refs/heads/main/Text273.lua"))()
+        elseif opt == "EXPANDIR HITBOX" then
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/davidsebas348-hub/Text368/refs/heads/main/Text368.lua"))()
 
         elseif opt == "HACER SHAWARMA" then
             loadstring(game:HttpGet("https://raw.githubusercontent.com/davidsebas348-hub/Text284/refs/heads/main/Text284.lua"))()
