@@ -773,7 +773,7 @@ local scrollConfig = {
 -- ======================
 -- MENUS
 -- ======================
-local menuOrder = {"MAIN","ESP","CRIMINAL","SHERIFF","OBBY","DINERO","FPS","YOUTUBE"}
+local menuOrder = {"MAIN","ESP","CRIMINAL","SHERIFF","OBBY","DINERO","FPS"}
 local menuData = {
     ["MAIN"] = {
     "INVISIBLE POR 7 SEGUNDOS",
